@@ -1,0 +1,17 @@
+p {
+  font-family: sans-serif;
+  font-size: 12pt;
+}
+
+mark {
+  background-color: #c3ddc3;
+}
+
+.subtitle {
+  color: grey;
+  font-style: italic;
+}
+
+#the-bamboo-cutter {
+  border-bottom: 10px dotted green;
+}
