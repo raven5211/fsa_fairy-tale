@@ -1,3 +1,9 @@
+## important links:
+
+[source repo](https://github.com/FullstackAcademy/fairy-tale.git)
+
+---
+
 # Fairy Tale
 
 In this guided practice, you'll write CSS to style a text-focused HTML document.
